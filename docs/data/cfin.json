@@ -90,23 +90,23 @@
   "backtest": {
     "s1": {
       "sinyal": 42,
-      "menang": 23,
+      "menang": 22,
       "hit3": 0,
-      "ret_total": -0.014891638002981196,
-      "sinyal_terakhir": false
+      "ret_total": -0.014891255406766094,
+      "sinyal_terakhir": true
     },
     "s2": {
       "sinyal": 2,
       "menang": 2,
       "hit3": 0,
-      "ret_total": 0.008431908814259682,
+      "ret_total": 0.008431815017880862,
       "sinyal_terakhir": false
     },
     "s3": {
       "sinyal": 8,
-      "menang": 6,
+      "menang": 7,
       "hit3": 1,
-      "ret_total": 0.07179018574351681,
+      "ret_total": 0.07179041054643294,
       "sinyal_terakhir": false
     },
     "s_and": {
@@ -118,21 +118,21 @@
     },
     "s_or": {
       "sinyal": 44,
-      "menang": 25,
+      "menang": 24,
       "hit3": 0,
-      "ret_total": -0.006459729188721509,
-      "sinyal_terakhir": false
+      "ret_total": -0.00645944038888522,
+      "sinyal_terakhir": true
     }
   },
   "harian": {
     "sampel_hari": 252,
     "peluang_naik_target": 0.0,
-    "win_rate": 0.4166666666666667,
-    "rata_gap": 0.0008277579114675752,
+    "win_rate": 0.4126984126984127,
+    "rata_gap": 0.0008277576698288945,
     "median_gap": 0.0,
-    "rata_gap_positif": 0.005636393760268443,
-    "volatilitas_gap": 0.007456334439331153,
-    "volume_rata": 2891044.2687747036,
+    "rata_gap_positif": 0.0056905892686080674,
+    "volatilitas_gap": 0.0074563344662623215,
+    "volume_rata": 2923735.57312253,
     "target": 0.03
   }
 }
