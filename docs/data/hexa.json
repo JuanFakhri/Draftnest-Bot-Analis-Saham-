@@ -73,7 +73,7 @@
     }
   ],
   "pasar": {
-    "harga_saham": 2990.0,
+    "harga_saham": 3000.0,
     "saham_beredar": 840000000.0,
     "per_sektor": null,
     "pbv_sektor": null,
@@ -90,23 +90,23 @@
   "backtest": {
     "s1": {
       "sinyal": 58,
-      "menang": 27,
+      "menang": 29,
       "hit3": 1,
-      "ret_total": 0.10127954395381054,
+      "ret_total": 0.10128004715252045,
       "sinyal_terakhir": false
     },
     "s2": {
       "sinyal": 1,
-      "menang": 1,
+      "menang": 0,
       "hit3": 0,
-      "ret_total": 5.9194443547898364e-08,
+      "ret_total": -3.80255659227342e-08,
       "sinyal_terakhir": false
     },
     "s3": {
       "sinyal": 4,
       "menang": 2,
       "hit3": 0,
-      "ret_total": 0.011296626962200088,
+      "ret_total": 0.011296705784758524,
       "sinyal_terakhir": false
     },
     "s_and": {
@@ -118,9 +118,9 @@
     },
     "s_or": {
       "sinyal": 59,
-      "menang": 28,
+      "menang": 29,
       "hit3": 1,
-      "ret_total": 0.10127960314825409,
+      "ret_total": 0.10128000912695453,
       "sinyal_terakhir": false
     }
   },
@@ -132,7 +132,7 @@
     "median_gap": 0.0,
     "rata_gap_positif": 0.0017804960394789244,
     "volatilitas_gap": 0.003903292663136774,
-    "volume_rata": 388377.4703557312,
+    "volume_rata": 387738.7351778656,
     "target": 0.03
   }
 }

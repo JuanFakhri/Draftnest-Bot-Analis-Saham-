@@ -89,24 +89,24 @@
   },
   "backtest": {
     "s1": {
-      "sinyal": 8,
-      "menang": 5,
+      "sinyal": 9,
+      "menang": 6,
       "hit3": 1,
-      "ret_total": 0.05066637273499578,
-      "sinyal_terakhir": true
+      "ret_total": 0.058358712795188776,
+      "sinyal_terakhir": false
     },
     "s2": {
       "sinyal": 2,
       "menang": 1,
       "hit3": 0,
-      "ret_total": 0.0030959076002137344,
+      "ret_total": 0.003095968443040574,
       "sinyal_terakhir": false
     },
     "s3": {
       "sinyal": 3,
       "menang": 0,
       "hit3": 0,
-      "ret_total": -1.22561371730845e-07,
+      "ret_total": -1.2075013213767845e-08,
       "sinyal_terakhir": false
     },
     "s_and": {
@@ -117,22 +117,22 @@
       "sinyal_terakhir": false
     },
     "s_or": {
-      "sinyal": 10,
-      "menang": 6,
+      "sinyal": 11,
+      "menang": 7,
       "hit3": 1,
-      "ret_total": 0.053762280335209515,
-      "sinyal_terakhir": true
+      "ret_total": 0.06145468123822934,
+      "sinyal_terakhir": false
     }
   },
   "harian": {
     "sampel_hari": 252,
     "peluang_naik_target": 0.011904761904761904,
-    "win_rate": 0.503968253968254,
-    "rata_gap": 0.00036341542433335184,
-    "median_gap": 2.2077095499026515e-09,
-    "rata_gap_positif": 0.00603967067992309,
-    "volatilitas_gap": 0.016800239025183846,
-    "volume_rata": 5239584.980237154,
+    "win_rate": 0.5079365079365079,
+    "rata_gap": 0.000393940618019453,
+    "median_gap": 4.1768681091979085e-09,
+    "rata_gap_positif": 0.006052581906582344,
+    "volatilitas_gap": 0.0168065631279851,
+    "volume_rata": 5218301.976284585,
     "target": 0.03
   }
 }
