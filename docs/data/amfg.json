@@ -73,7 +73,7 @@
     }
   ],
   "pasar": {
-    "harga_saham": 3240.0,
+    "harga_saham": 3230.0,
     "saham_beredar": 434000000.0,
     "per_sektor": null,
     "pbv_sektor": null,
@@ -90,9 +90,9 @@
   "backtest": {
     "s1": {
       "sinyal": 18,
-      "menang": 10,
+      "menang": 8,
       "hit3": 1,
-      "ret_total": 0.012695864339819169,
+      "ret_total": 0.01269491035329802,
       "sinyal_terakhir": false
     },
     "s2": {
@@ -106,7 +106,7 @@
       "sinyal": 1,
       "menang": 1,
       "hit3": 0,
-      "ret_total": 0.021276701157338564,
+      "ret_total": 0.021276608378407547,
       "sinyal_terakhir": false
     },
     "s_and": {
@@ -118,21 +118,21 @@
     },
     "s_or": {
       "sinyal": 18,
-      "menang": 10,
+      "menang": 8,
       "hit3": 1,
-      "ret_total": 0.012695864339819169,
+      "ret_total": 0.01269491035329802,
       "sinyal_terakhir": false
     }
   },
   "harian": {
     "sampel_hari": 252,
     "peluang_naik_target": 0.06349206349206349,
-    "win_rate": 0.3412698412698413,
-    "rata_gap": -0.0005839024596313967,
+    "win_rate": 0.3373015873015873,
+    "rata_gap": -0.0006090979263501498,
     "median_gap": 0.0,
-    "rata_gap_positif": 0.013776142614783703,
-    "volatilitas_gap": 0.017075487272109707,
-    "volume_rata": 26553.359683794468,
+    "rata_gap_positif": 0.01386351773245027,
+    "volatilitas_gap": 0.017069899758789333,
+    "volume_rata": 26244.268774703556,
     "target": 0.03
   }
 }
